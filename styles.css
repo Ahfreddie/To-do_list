@@ -1,12 +1,12 @@
 body {
   font-family: "Gill Sans", sans-serif;
-  background-color: #3b4a6b;
-  color: #f6f7fb;
+  background-color: #11012e;
+  color: #ffcc00;
   font-size: 16px;
 }
 
 .list-body {
-  background-color: #23b2da;
+  background-color: #2a0c62;
   width: 500px;
   padding: 20px;
   border-radius: 20px;
@@ -17,30 +17,37 @@ body {
 
 h1 {
   text-align: center;
+  font-family: Impact; /* still figuring out a better fot for the headibng */
+  font-size: 40px;
 }
 
 li {
   list-style-position: outside;
   line-height: 2;
-  padding: 5px;
 }
 
 .list-item {
   list-style-type: none;
+  color: #11012e;
   padding: 5px;
-  background-color: #f1d43a;
+  background-color: #ffcc00;
   margin-bottom: 15px;
-  padding: 5px;
+  padding: 15px;
   border-radius: 16px;
+  transition: transform 0.2s ease; /* makes the list card pop up on hover for bring focus on the list item */
+}
+
+.list-item:hover {
+  transform: scale(1.05);
 }
 
 .sub-item li {
   list-style-type: disc;
-  padding-left: 20px;
+  padding-left: 15px;
 }
 
 a:link {
-  color: #f23456;
+  color: #ff018f;
   text-decoration: none;
 }
 
@@ -50,10 +57,10 @@ a:visited {
 }
 
 a:hover {
-  color: #ff008e;
+  color: #8400c0;
 }
 
 a:focus {
-  color: blue;
-  outline: 2px solid olivedrab;
+  color: orangered;
+  outline: 2px solid #2a0c62;
 }
